@@ -1,0 +1,1 @@
+This skill does not use asset files. The output (DESIGN.md) is generated dynamically.
